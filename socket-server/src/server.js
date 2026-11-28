@@ -15,7 +15,11 @@ const io = new Server(server, {
   cors: { origin: allowedOrigins, methods: ["GET", "POST"] },
 });
 
+
+
 app.get("/health", (_request, response) => response.json({ status: "ok" }));
 registerSocketHandlers(io, backendUrl);
 
 server.listen(port, () => console.log(`Socket server listening on ${port}`));
+
+
